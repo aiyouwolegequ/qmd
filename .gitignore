@@ -10,7 +10,6 @@ texts/
 .github/copilot/
 *.md
 !README.md
-!CLAUDE.md
 !CHANGELOG.md
 !skills/**/*.md
 !finetune/*.md
